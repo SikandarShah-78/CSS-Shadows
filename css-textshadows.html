@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Text-Shadows</title>
+    <style>
+        .txt-shadow{
+            border: 4px solid darkblue;
+            border-radius: 5px;
+            /* outline is outside of the border. And we cannot change the width of the outline. Also it change its shape according to the border radius. Exactly same as a border.  */
+            outline: 6px solid fuchsia;
+            /* outline-offset:22px; is a distance from the border */
+            outline-offset: 20px;
+            color: rgb(124, 13, 100);
+            padding: 30px;
+            margin: 40px;
+            font-size: 40px;
+            text-shadow: 7px 7px 4px salmon;
+        }
+    </style>
+</head>
+<body>
+    <div class="txt-shadow">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Soluta amet dolorum sint adipisci vel laboriosam? Libero quae, repellat, alias adipisci ut laudantium ea quisquam assumenda odio at aliquid necessitatibus voluptatibus facere reiciendis nam.</div>
+</body>
+</html>
